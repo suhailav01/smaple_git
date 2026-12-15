@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form Controls</title>
+</head>
+<body>
+
+    <h1>HTML Form Controls</h1>
+    <p>this is forms</p>
+    <form >
+
+        <!-- Text Input -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name">
+        <br><br>
+
+        <!-- Email Input -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email">
+        <br><br>
+
+        <!-- Password Input -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+        <br><br>
+
+        <!-- Number Input -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="1" max="100">
+        <br><br>
+
+        <!-- Telephone Input -->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <!-- URL Input -->
+        <label for="website">Website:</label>
+        <input type="url" id="website" name="website">
+        <br><br>
+
+        <!-- Search Input -->
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search">
+        <br><br>
+
+        <!-- Date Input -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <!-- Time Input -->
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time">
+        <br><br>
+
+        <!-- DateTime Local -->
+        <label for="meeting">Meeting Date & Time:</label>
+        <input type="datetime-local" id="meeting" name="meeting">
+        <br><br>
+
+        <!-- Month Input -->
+        <label for="month">Month:</label>
+        <input type="month" id="month" name="month">
+        <br><br>
+
+        <!-- Week Input -->
+        <label for="week">Week:</label>
+        <input type="week" id="week" name="week">
+        <br><br>
+
+        <!-- Color Input -->
+        <label for="color">Choose Color:</label>
+        <input type="color" id="color" name="color">
+        <br><br>
+
+        <!-- File Input -->
+        <label for="file">Upload File:</label>
+        <input type="file" id="file" name="file">
+        <br><br>
+
+        <!-- Multiple File Input -->
+        <label for="files">Upload Multiple Files:</label>
+        <input type="file" id="files" name="files" multiple>
+        <br><br>
+
+        <!-- Radio Buttons -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <!-- Checkboxes -->
+        <p>Select Skills:</p>
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="js" name="skills" value="javascript">
+        <label for="js">JavaScript</label>
+        <br><br>
+
+        <!-- Select Dropdown -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="">Select Country</option>
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="canada">Canada</option>
+        </select>
+        <br><br>
+
+        <!-- Multiple Select -->
+        <label for="courses">Select Courses:</label>
+        <select id="courses" name="courses" multiple>
+            <option value="mern">MERN Stack</option>
+            <option value="python">Python</option>
+            <option value="django">Django</option>
+            <option value="java">Java</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea -->
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" name="address"
+                  rows="4" cols="30"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <!-- Range Input -->
+        <label for="range">Experience Level:</label>
+        <input type="range" id="range" name="experience"
+               min="0" max="10">
+        <br><br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="user_id" value="101">
+
+        <!-- Datalist -->
+        <label for="browser">Choose Browser:</label>
+        <input list="browsers" id="browser" name="browser">
+        <datalist id="browsers">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Edge">
+            <option value="Safari">
+        </datalist>
+        <br><br>
+
+        <!-- Output -->
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" value="1">
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+        <!-- Reset Button -->
+        <input type="reset" value="Reset">
+
+        <!-- Normal Button -->
+        <input type="button" value="Click Me">
+
+        <!-- Button Element -->
+        <button type="button">Normal Button</button>
+
+    </form>
+
+</body>
+</html>
